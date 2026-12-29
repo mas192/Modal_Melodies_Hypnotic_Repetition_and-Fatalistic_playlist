@@ -85,6 +85,7 @@
 17. La chanson des vieux amants - Jacques Brel
 18. Lilac Wine - Eartha Kitt
 19. Emmenez-moi - Charles Aznavour
+20. You Always Hurt the One You Love - The Mills Brothers
 
 ## The Glass Room
 1. Ambre - Nils Frahm
@@ -105,3 +106,9 @@
 
 ## The Amber Hearth
 1. Hear Me Out - Irma
+
+## The Brass Ballroom
+1. Rum and Coca-Cola - The Andrews Sisters
+2. Let Yourself Go - The Boswell Sisters
+3. Shout, Sister, Shout! - The Boswell Sisters
+4. We Cats Will Swing for You - The Cats and the Fiddle
