@@ -1,6 +1,6 @@
 # Modal Melodies: Hypnotic Repetition and Fatalistic Playlists
 
-This repository catalogs a highly curated collection of audio environments. The collection is divided into seven distinct sonic rooms, each defined by strict architectural boundaries, specific vocal textures, and precise emotional atmospheres. 
+This repository catalogs a highly curated collection of audio environments. The collection is divided into eight distinct sonic rooms, each defined by strict architectural boundaries, specific vocal textures, and precise emotional atmospheres. 
 
 There is no crossover between these environments; a track must fit the exact physical and emotional dimensions of its designated room.
 
@@ -24,3 +24,6 @@ Warm, strictly analog, and highly sophisticated, this is a room of polished wood
 
 ## 7. The Amber Hearth
 This room is insulated, organic, and flooded with a deeply human warmth. It is the direct antithesis of the colder, fatalistic rooms, thriving on rhythmic momentum and earthy optimism. The sonic texture is built on upbeat acoustic guitar strumming, crisp percussion, and highly expressive, grounded soul vocals that lock perfectly into a steady groove.
+
+## 8. The Brass Ballroom
+Bright, bustling, and unapologetically mid-century, this room is built for 1930s through 1950s swing, jive, and high-energy dance-floor momentum. The sonic texture is anchored by tightly synchronized close-harmony vocal groups, punchy big-band horn sections or driving string-backed swing rhythms, and crisp analog warmth. It trades the solitary gloom of the other vintage spaces for nostalgic showmanship and propulsive rhythm.
