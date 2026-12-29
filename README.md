@@ -1,6 +1,6 @@
 # Modal Melodies: Hypnotic Repetition and Fatalistic Playlists
 
-This repository catalogs a highly curated collection of audio environments. The collection is divided into eight distinct sonic rooms, each defined by strict architectural boundaries, specific vocal textures, and precise emotional atmospheres. 
+This repository catalogs a highly curated collection of audio environments. The collection is divided into nine distinct sonic rooms, each defined by strict architectural boundaries, specific vocal textures, and precise emotional atmospheres. 
 
 There is no crossover between these environments; a track must fit the exact physical and emotional dimensions of its designated room.
 
@@ -27,3 +27,6 @@ This room is insulated, organic, and flooded with a deeply human warmth. It is t
 
 ## 8. The Brass Ballroom
 Bright, bustling, and unapologetically mid-century, this room is built for 1930s through 1950s swing, jive, and high-energy dance-floor momentum. The sonic texture is anchored by tightly synchronized close-harmony vocal groups, punchy big-band horn sections or driving string-backed swing rhythms, and crisp analog warmth. It trades the solitary gloom of the other vintage spaces for nostalgic showmanship and propulsive rhythm.
+
+## 9. Lucid Kicks
+Clear-headed, playful, and rhythmically kinetic, this room captures an unbothered, observant ease set against a driving groove. Built on crisp breakbeats, drum-and-bass shuffles, deep basslines, and laid-back, rhythmically locked rap or spoken-word delivery, it trades melancholy and theatricality for buoyant detachment and steady forward momentum.
