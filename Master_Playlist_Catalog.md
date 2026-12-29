@@ -84,6 +84,7 @@
 16. (Where Do I Begin) Love Story [1994 Remaster] - Shirley Bassey
 17. La chanson des vieux amants - Jacques Brel
 18. Lilac Wine - Eartha Kitt
+19. Emmenez-moi - Charles Aznavour
 
 ## The Glass Room
 1. Ambre - Nils Frahm
