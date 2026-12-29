@@ -65,6 +65,7 @@
 13. Si seulement je pouvais lui manquer - Calogero
 14. True Love Waits - Radiohead
 15. Lover, You Should've Come Over - Jeff Buckley
+16. One - Metallica
 
 ## Midnight Cabaret
 1. Ne me quitte pas (Ré-enregistrement 1972) - Jacques Brel
@@ -113,3 +114,6 @@
 2. Let Yourself Go - The Boswell Sisters
 3. Shout, Sister, Shout! - The Boswell Sisters
 4. We Cats Will Swing for You - The Cats and the Fiddle
+
+## Lucid Kicks
+1. Flowin' Prose - Beastie Boys
