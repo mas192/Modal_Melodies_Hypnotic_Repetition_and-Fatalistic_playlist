@@ -64,6 +64,7 @@
 12. The Blower's Daughter - Damien Rice
 13. Si seulement je pouvais lui manquer - Calogero
 14. True Love Waits - Radiohead
+15. Lover, You Should've Come Over - Jeff Buckley
 
 ## Midnight Cabaret
 1. Ne me quitte pas (Ré-enregistrement 1972) - Jacques Brel
